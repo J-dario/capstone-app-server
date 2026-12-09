@@ -1,0 +1,17 @@
+{
+  "name": "bgroupc01",
+  "version": "1.0.0",
+  "description": "| Name               | Role               | Github        | Email                |\r |--------------------|--------------------|---------------|----------------------|\r | Javier Dario       | Backend            | J-dario       | jdario@myseneca.ca   |\r | Itzel Velez        | Front End          | itzelmeritxell| ivelez@myseneca.ca   |",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.4",
+    "express": "^5.2.1",
+    "mongoose": "^9.10.2"
+  }
+}
